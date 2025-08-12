@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Marvel - Acessibilidade</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav aria-label="Menu principal da Marvel">
+            <ul>
+                <li><a href="#home" aria-label="Ir para a página inicial">Home</a></li>
+                <li><a href="#heroes" aria-label="Ir para os heróis">Heróis</a></li>
+                <li><a href="#comics" aria-label="Ir para os quadrinhos">Quadrinhos</a></li>
+                <li><a href="#about" aria-label="Ir para a seção sobre">Sobre</a></li>
+                <li><a href="#origins" aria-label="Ir para a seção sobre as origens da Marvel">Origens da Marvel</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="home" role="main">
+        <section aria-labelledby="section-heroes">
+            <h1 id="section-heroes">Heróis Marvel</h1>
+            <div class="hero-cards">
+                <article class="hero-card" tabindex="0" aria-label="Homem-Aranha">
+                    <img src="https://rollingstone.com.br/media/uploads/2023/02/homem-aranha-hq-foto-divulgacao.jpg" alt="Homem-Aranha com traje clássico.">
+                    <h2>Homem-Aranha</h2>
+                    <p>Um dos heróis mais famosos da Marvel e símbolo de responsabilidade e perseverança.</p>
+                </article>
+
+                <article class="hero-card" tabindex="0" aria-label="Capitão América">
+                    <img src="https://static.wikia.nocookie.net/marvel-cosmic/images/9/99/Capit%C3%A3o_America.jpg/revision/latest?cb=20150715013805&path-prefix=pt-br" alt="Capitão América com escudo e uniforme clássico">
+                    <h2>Capitão América</h2>
+                    <p>O líder da Vingadores e símbolo de coragem e honra.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="comics">
+            <h2>Quadrinhos da Marvel</h2>
+            <p>A Marvel tem uma vasta coleção de quadrinhos. Descubra suas histórias favoritas!</p>
+        </section>
+
+        <section id="about">
+            <h2>Sobre a Marvel</h2>
+            <p>A Marvel é uma das maiores editoras de quadrinhos, criando mundos e personagens icônicos.</p>
+        </section>
+
+        <!-- Seção sobre as origens da Marvel e seus criadores -->
+        <section id="origins">
+            <h2>Origens da Marvel e seus Criadores</h2>
+            <p>A Marvel foi fundada em 1939 como Timely Publications por Martin Goodman. Inicialmente, a editora focava em publicar revistas de aventura e ficção científica, mas foi nos anos 60 que ela começou a se transformar na gigante que é hoje. A Marvel se destacou ao criar personagens que eram mais humanos e com falhas, algo inovador na época.</p>
+
+            <p>Entre os criadores mais notáveis da Marvel estão:</p>
+
+            <ul>
+                <li><strong>Stan Lee</strong> - O nome mais associado à Marvel, Lee foi o principal roteirista e editor. Ele ajudou a criar vários dos heróis mais populares, como o Homem-Aranha, os Vingadores e os X-Men. Sua abordagem era dar aos heróis problemas humanos, tornando-os mais relacionáveis.</li>
+                <li><strong>Jack Kirby</strong> - O "Rei" dos quadrinhos, Kirby foi o co-criador de muitos heróis icônicos, incluindo o Capitão América, o Quarteto Fantástico e o Thor. Seu estilo artístico inovador e suas histórias épicas ajudaram a definir o visual e a narrativa da Marvel.</li>
+                <li><strong>Steve Ditko</strong> - Co-criador do Homem-Aranha e Doutor Estranho, Ditko trouxe um estilo único para a Marvel. Suas histórias de terror e ficção científica também foram fundamentais para o desenvolvimento da editora.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Marvel. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
